@@ -4,7 +4,7 @@ import Badge from '../Badge';
 import bgImg from "/src/assets/cer2.webp"
 import RemoveRedEyeOutlinedIcon from '@mui/icons-material/RemoveRedEyeOutlined';
 import CertificateModal from './CertificateModal';
-import certificateImg from "/src/assets/cer2.webp"
+import certificateImg from "/src/assets/CodeFusion Web Development Certificate.webp"
 
 export default function Certifications() {
     const [selectedCertificate, setSelectedCertificate] = useState(null);
