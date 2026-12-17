@@ -113,7 +113,7 @@ export default function Contact() {
                 className="relative z-10 w-full md:w-[78%] lg:w-[70%] md:ml-auto mt-12 sm:mt-20 md:mt-28 bg-[var(--bg-clr)] text-white rounded-none px-6 py-10 sm:px-10 sm:py-12 md:p-14 lg:p-16 shadow-2xl"
             >
                 <Typography className="!text-xs !font-semibold !tracking-[0.3em] !uppercase !mb-8 md:!mb-12 !text-white/80">
-                    REACH US
+                    REACH ME
                 </Typography>
 
                 <form className="flex flex-col gap-10 md:gap-14 w-full" onSubmit={handleSubmit}>

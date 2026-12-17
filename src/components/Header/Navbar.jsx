@@ -15,7 +15,7 @@ export default function Navbar() {
         { label: "Skills", href: "#skills" },
         { label: "Projects", href: "#projects" },
         { label: "Certifications", href: "#certifications" },
-        { label: "Contacts", href: "#contacts" },
+        { label: "Contact", href: "#contacts" },
     ];
 
     const toggleMenu = () => {
